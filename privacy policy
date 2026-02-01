@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; background-color: #f9f9f9; color: #333; }
+        h1 { color: #0077b5; }
+        p { margin-bottom: 15px; }
+        .container { max-width: 800px; margin: auto; background: #fff; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p>This is a temporary privacy policy created for testing purposes of a LinkedIn application.</p>
+        <p>We do not collect, store, or share any personal data from users for this test application.</p>
+        <p>All data provided during testing will be used solely for app development and integration purposes.</p>
+        <p>Once the application moves to production, a full privacy policy will be implemented and publicly available.</p>
+        <p>If you have any questions regarding this temporary policy, please contact the app developer.</p>
+        <p>Thank you for your understanding.</p>
+    </div>
+</body>
+</html>
